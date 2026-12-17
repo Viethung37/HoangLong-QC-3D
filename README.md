@@ -1,2 +1,2 @@
 # HoangLong-QC-3D
-ung tâm chất lượng Hoàng Long
+Trung tâm chất lượng Hoàng Long
